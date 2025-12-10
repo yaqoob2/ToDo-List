@@ -1,16 +1,41 @@
-# React + Vite
+# 🌟 Glassy Todo List (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautifully designed **glassy, modern Todo List application** built using **React + Vite**, featuring a clean UI, glassmorphism effects, soft shadows, and smooth interactions.
 
-Currently, two official plugins are available:
+This project is perfect for beginners learning React or anyone who wants to see how a polished UI can be built with simple CSS.
+ 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎨 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✔️ Glassmorphism UI (blur + transparency)
+- ✔️ Add new todo tasks
+- ✔️ Delete tasks
+- ✔️ Smooth animations & hover effects
+- ✔️ Clean & responsive design
+- ✔️ Beginner-friendly React structure
+- ✔️ Component-based architecture
 
-## Expanding the ESLint configuration
+---
+| Layer           | Technology                 |
+| --------------- | -------------------------- |
+| Frontend        | React (Vite)               |
+| Styling         | Custom CSS (Glassmorphism) |
+| Language        | JavaScript                 |
+| Build Tool      | Vite                       |
+| Version Control | Git + GitHub               |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+glassy-todo/
+│── public/
+│── src/
+│   │── App.jsx
+│   │── main.jsx
+│   │── TodoInput.jsx
+│   │── TodoItem.jsx
+│   │── index.css
+│── .gitignore
+│── package.json
+│── README.md
+
